@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+
+{% block title %} Detalle libros {% endblock %}
+
+{% block content %}
+<h2>Detalle de libro</h2>
+<p>{{nombreLibro}}</p>
+<a href="{% url 'libros2' %}">Volver</a>
+{% endblock %}
+

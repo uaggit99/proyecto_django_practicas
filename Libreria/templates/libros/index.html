@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block title %} Libros {% endblock %}
+
+{% block content %}
+<h2>Libros en Existencia</h2>
+<p><strong>Nombre: </strong>{{nombre}}</p>
+<p><strong>Autor: </strong>{{autor}}</p>
+<p><strong>Fecha: </strong>{{fecha_hoy | date:"d/m/Y H:i"}}</p>
+<p><strong>Precio: </strong>{{precio}}.00</p>
+
+
+{% comment %}
+ejemplo de un tag
+{% endcomment %}
+
+{% if precio >= 50 %}
+<p>Oferta especial</p>
+{% else %}
+<p>Precio de Lanzamiento</p>
+{% endif %}
+{% for f in '123456' %}
+<p>Vuelta de bucle: {{forloop.counter}}</p>
+{% endfor %}
+
+<a href="{% url 'detallelibro' %}">Detalle</a>
+
+{% endblock %}
